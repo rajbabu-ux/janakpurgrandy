@@ -1,0 +1,6 @@
+{
+  "name": "Janakpur Grandy Hospital",
+  "description": "Professional landing page for Janakpur Grandy Hospital (P) Ltd. in Janakpurdham, Nepal with 24/7 services, online appointment booking, and multi-language support (English/Nepali).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
